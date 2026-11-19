@@ -22,3 +22,8 @@ Thumbs.db
 
 # Temporary files
 *.tmp
+# Added by Auto-Setup
+node_modules/
+dist/
+build/
+
